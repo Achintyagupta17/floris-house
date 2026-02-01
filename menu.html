@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Floris House | Alta Cucina a Torino</title>
+    <meta name="description"
+        content="Scopri il nostro menu squisito con i migliori piatti della tradizione piemontese. Dall'aperitivo alla cena, ogni piatto è preparato con passione da Floris House.">
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body id="top">
+
+    <!-- PRELOADER -->
+    <div class="preload" data-preload>
+        <img src="./assets/images/logo.png" alt="Floris House" class="logo-preload">
+        <p class="text">Floris House</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" data-header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="./assets/images/logo.png" alt="Floris House" width="180" height="60">
+            </a>
+
+            <nav class="navbar" data-navbar>
+                <ul class="navbar-list">
+                    <li><a href="index.html" class="navbar-link">Home</a></li>
+                    <li><a href="index.html#concept" class="navbar-link">Chi Siamo</a></li>
+                    <li><a href="menu.html" class="navbar-link active">Menu</a></li>
+                    <li><a href="reservation.html" class="navbar-link">Prenotazioni</a></li>
+                    <li><a href="perfumes.html" class="navbar-link">Profumi</a></li>
+                </ul>
+            </nav>
+
+            <a href="reservation.html" class="btn btn-reserve">Prenota un Tavolo</a>
+
+            <button class="nav-toggle" aria-label="Apri menu" data-nav-toggle>
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE NAV -->
+    <div class="nav-overlay" data-nav-overlay></div>
+    <nav class="mobile-nav" data-mobile-nav>
+        <button class="close-btn" aria-label="Chiudi menu" data-nav-close>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <img src="./assets/images/logo.png" alt="Floris House" class="logo">
+        <ul class="mobile-nav-list">
+            <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li class="mobile-nav-item"><a href="index.html#concept" class="mobile-nav-link">Chi Siamo</a></li>
+            <li class="mobile-nav-item"><a href="menu.html" class="mobile-nav-link active">Menu</a></li>
+            <li class="mobile-nav-item"><a href="reservation.html" class="mobile-nav-link">Prenotazioni</a></li>
+            <li class="mobile-nav-item"><a href="perfumes.html" class="mobile-nav-link">Profumi</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <span class="section-subtitle">Eccellenza Culinaria</span>
+                <h1 class="page-title">Il Nostro Menu</h1>
+                <p class="page-subtitle">Una sinfonia di sapori creata con passione e precisione</p>
+            </div>
+        </section>
+
+        <!-- APERITIVO MENU -->
+        <section class="menu-section" id="aperitivo">
+            <div class="container">
+                <div class="menu-category fade-in">
+                    <h2 class="menu-category-title">Aperitivo</h2>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Floris Spritz</h3>
+                            <p class="menu-item-desc">Prosecco, arancia amara, erbe fresche, soda</p>
+                        </div>
+                        <span class="menu-item-price">€14</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Negroni Classico</h3>
+                            <p class="menu-item-desc">Gin, Campari, vermouth dolce, scorza d'arancia</p>
+                        </div>
+                        <span class="menu-item-price">€16</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Bellini al Torino</h3>
+                            <p class="menu-item-desc">Purea di pesca bianca, Prosecco Superiore</p>
+                        </div>
+                        <span class="menu-item-price">€15</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Selezione di Olive Italiane</h3>
+                            <p class="menu-item-desc">Taggiasca, Castelvetrano, marinate alle erbe</p>
+                        </div>
+                        <span class="menu-item-price">€8</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Focaccia di Recco</h3>
+                            <p class="menu-item-desc">Focaccia sottilissima, stracchino, miele al tartufo</p>
+                        </div>
+                        <span class="menu-item-price">€12</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LUNCH MENU -->
+        <section class="menu-section" id="lunch">
+            <div class="container">
+                <div class="menu-category fade-in">
+                    <h2 class="menu-category-title">Pranzo</h2>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Vitello Tonnato</h3>
+                            <p class="menu-item-desc">Vitello cotto lentamente, crema di tonno e capperi, capperi
+                                croccanti</p>
+                        </div>
+                        <span class="menu-item-price">€24</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Burrata e Pomodori</h3>
+                            <p class="menu-item-desc">Burrata cremosa, pomodori antichi, aceto balsamico invecchiato,
+                                basilico</p>
+                        </div>
+                        <span class="menu-item-price">€22</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Risotto al Barolo</h3>
+                            <p class="menu-item-desc">Riso Carnaroli, riduzione di Barolo, Parmigiano 36 mesi</p>
+                        </div>
+                        <span class="menu-item-price">€28</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Agnolotti del Plin</h3>
+                            <p class="menu-item-desc">Pasta tradizionale piemontese, ripieno di arrosto, burro e salvia
+                            </p>
+                        </div>
+                        <span class="menu-item-price">€26</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Branzino al Forno</h3>
+                            <p class="menu-item-desc">Branzino mediterraneo, limone, capperi, pomodorini</p>
+                        </div>
+                        <span class="menu-item-price">€34</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Tagliata di Manzo</h3>
+                            <p class="menu-item-desc">Manzo piemontese alla griglia, rucola, Parmigiano stagionato,
+                                balsamico</p>
+                        </div>
+                        <span class="menu-item-price">€36</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DINNER MENU -->
+        <section class="menu-section" id="dinner">
+            <div class="container">
+                <div class="menu-category fade-in">
+                    <h2 class="menu-category-title">Cena</h2>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Tartare di Fassona</h3>
+                            <p class="menu-item-desc">Manzo Fassona tagliato a mano, tuorlo d'uovo, tartufo, crostini
+                            </p>
+                        </div>
+                        <span class="menu-item-price">€28</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Carpaccio di Polpo</h3>
+                            <p class="menu-item-desc">Polpo tenero, sedano, limone, olio extravergine d'oliva</p>
+                        </div>
+                        <span class="menu-item-price">€26</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Tajarin al Tartufo</h3>
+                            <p class="menu-item-desc">Pasta all'uovo sottile, burro, generose lamelle di tartufo bianco
+                                d'Alba</p>
+                        </div>
+                        <span class="menu-item-price">€48</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Risotto allo Zafferano</h3>
+                            <p class="menu-item-desc">Carnaroli, vero zafferano, midollo, foglia d'oro</p>
+                        </div>
+                        <span class="menu-item-price">€32</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Filetto di Manzo Rossini</h3>
+                            <p class="menu-item-desc">Filetto pregiato, foie gras, tartufo nero, riduzione al Madeira
+                            </p>
+                        </div>
+                        <span class="menu-item-price">€58</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Astice alla Catalana</h3>
+                            <p class="menu-item-desc">Astice intero, pomodori, cipolle, olio extravergine d'oliva</p>
+                        </div>
+                        <span class="menu-item-price">€65</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Carrè d'Agnello</h3>
+                            <p class="menu-item-desc">Costolette d'agnello in crosta di erbe, verdure di stagione, salsa
+                                al rosmarino</p>
+                        </div>
+                        <span class="menu-item-price">€44</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESSERT -->
+        <section class="menu-section" id="dessert">
+            <div class="container">
+                <div class="menu-category fade-in">
+                    <h2 class="menu-category-title">Dolci</h2>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Tiramisù della Casa</h3>
+                            <p class="menu-item-desc">La nostra ricetta segreta, mascarpone, espresso, cacao</p>
+                        </div>
+                        <span class="menu-item-price">€14</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Panna Cotta</h3>
+                            <p class="menu-item-desc">Crema alla vaniglia, coulis di frutti di bosco</p>
+                        </div>
+                        <span class="menu-item-price">€12</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Bonet Piemontese</h3>
+                            <p class="menu-item-desc">Tradizionale budino al cioccolato e amaretto</p>
+                        </div>
+                        <span class="menu-item-price">€13</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3 class="menu-item-name">Selezione di Formaggi Italiani</h3>
+                            <p class="menu-item-desc">Cinque formaggi artigianali, miele, mostarda, noci</p>
+                        </div>
+                        <span class="menu-item-price">€18</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="reservation-cta">
+            <div class="reservation-cta-bg">
+                <img src="./assets/images/interior-1.jpg" alt="Interno Floris House">
+            </div>
+            <div class="container">
+                <span class="section-subtitle">Unisciti a Noi</span>
+                <h2 class="headline-1">Prenota il Tuo Tavolo</h2>
+                <a href="reservation.html" class="btn btn-primary">Effettua una Prenotazione</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="./assets/images/logo.png" alt="Floris House" class="logo">
+                    <p class="tagline">Dove la cucina incontra la fragranza</p>
+                </div>
+                <div class="footer-nav">
+                    <div class="footer-nav-group">
+                        <h4>Esplora</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="index.html#concept">Chi Siamo</a></li>
+                            <li><a href="menu.html">Menu</a></li>
+                            <li><a href="perfumes.html">Profumi</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <p class="label">Contatti</p>
+                    <address class="address">Palazzo Marenco<br>V. Cavour, 16<br>10123 Torino TO, Italia</address>
+                    <a href="tel:+390118126909" class="phone">+39 011 812 6909</a>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/florishouseconceptstore/" target="_blank" rel="noopener"
+                            aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Floris House. Tutti i Diritti Riservati.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Termini di Servizio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#top" class="back-to-top" data-back-to-top aria-label="Torna su">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </a>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
